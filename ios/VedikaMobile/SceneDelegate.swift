@@ -30,7 +30,7 @@ class SceneDelegate: RCTDefaultReactNativeFactoryDelegate, UIWindowSceneDelegate
     #endif
     
     reactNativeFactory?.startReactNative(
-      withModuleName: "VedikaMobile",
+      withModuleName: "Vedika",
       in: window,
       connectionOptions: connectionOptions
     )
